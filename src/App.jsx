@@ -9,6 +9,7 @@ import Requests from './components/Requests';
 import Users from './components/Users';
 import StakeholderManagement from './components/StakeholderManagement';
 import { Toaster } from 'sonner';
+import { Analytics } from '@vercel/analytics/react';
 
 const AppContent = () => {
   const { user, loading } = useAuth();
@@ -71,6 +72,7 @@ function App() {
     <AuthProvider>
       <AppContent />
       <Toaster position="top-right" richColors />
+      <Analytics />
     </AuthProvider>
   );
 }
